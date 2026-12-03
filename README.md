@@ -1,7 +1,8 @@
-@"
 # El Pollo Loco – Portfolio Build (Stephan Gilles)
 
-🎮 **Live Demo:** https://stegi78.github.io/El-Pollo-Loco-Final/
+**[El Pollo Loco im Browser starten](https://stegi78.github.io/El-Pollo-Loco-Final/)**
+
+Auf dem Startbildschirm **Start** wählen. Am Smartphone das Querformat verwenden.
 
 Jump & Run im Canvas: Flaschen sammeln, Gegner ausweichen, Endboss besiegen.  
 Optimiert für Desktop und Mobile (Landscape), inkl. Touch-Steuerung und Sound-Mute (Persistenz via localStorage).
