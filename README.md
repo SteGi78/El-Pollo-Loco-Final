@@ -16,4 +16,3 @@ Optimiert für Desktop und Mobile (Landscape), inkl. Touch-Steuerung und Sound-M
 
 ## Tech Stack
 HTML • CSS • JavaScript • Canvas
-"@ | Out-File -FilePath .\README.md -Encoding utf8
